@@ -13,10 +13,10 @@ def get_players():
     try:
         with open(SOCCER_FILE, 'r') as csvfile:
             csvreader = csv.DictReader(csvfile)
-            for row in csvreader:
-                for key in NUMERIC_FIELDS:
-                    row[key] = int(row[key])
-                players[row['player']] = row
+            for row in csvreader: #per ogni riga della tabella 
+                for key in NUMERIC_FIELDS: #per ogni elemento 
+                    row[key] = int(row[key]) #dalla lista degli elementi che SO essere numeri, converto in int
+                players[row['player']] = row #a ogni giocatore assegno una dict parameto:valore
 
     except OSError:
         print(f'Error: cannot read the file {SOCCER_FILE}')
