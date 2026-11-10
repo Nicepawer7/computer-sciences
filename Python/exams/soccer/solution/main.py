@@ -37,7 +37,7 @@ def get_efficient_fw(players):
             if forward_efficiency > highest_fw_efficiency:
                 highest_fw_efficiency = forward_efficiency
                 best_player = player
-    print(f'{best_player} is the goat of FW players')
+    print(f'{best_player} is the goat of FW players with {highest_fw_efficiency}')
 
 def get_efficient_mf(players):
     highest_mf_efficiency = 0
@@ -65,4 +65,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-
